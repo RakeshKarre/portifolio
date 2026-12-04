@@ -1,0 +1,54 @@
+{
+  "training": {
+    "billing": [
+      "invoice shows a duplicate charge",
+      "need a refund for my payment",
+      "card charged twice for subscription",
+      "billing receipt has the wrong amount",
+      "payment failed when renewing",
+      "download last month's invoice",
+      "cancel subscription and refund charge",
+      "update card details for billing"
+    ],
+    "access": [
+      "forgot password and cannot login",
+      "reset password email never arrived",
+      "account locked after login attempts",
+      "verification code expired during sign in",
+      "lost access to my account",
+      "login rejected with correct password",
+      "change account recovery email",
+      "authentication setup fails with verification code"
+    ],
+    "technical": [
+      "dashboard crashes after clicking export",
+      "uploaded report will not render",
+      "app freezes when opening settings",
+      "export download creates an empty file",
+      "dashboard displays a blank screen",
+      "bug causes report export to fail",
+      "application crashes on file upload",
+      "screen freezes when saving report"
+    ]
+  },
+  "holdout": {
+    "billing": [
+      "refund the duplicate subscription charge",
+      "where is the receipt for my payment",
+      "invoice has the wrong amount",
+      "reconcile rebilled ledger discrepancy"
+    ],
+    "access": [
+      "locked out of my account after login",
+      "password reset code expired",
+      "no recovery email for account verification",
+      "passkey enrollment unavailable"
+    ],
+    "technical": [
+      "dashboard crashes during report export",
+      "blank screen when opening the app",
+      "file upload crashes after saving",
+      "dashboard invoice password"
+    ]
+  }
+}

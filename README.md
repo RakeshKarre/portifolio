@@ -1,4 +1,18 @@
-💼 Rakesh Karre's Portfolio
+# Rakesh Karre · Software & Applied ML Portfolio
+
+B.Tech graduate in Artificial Intelligence and Machine Learning, based in Hyderabad. Interested in entry-level software engineering, QA automation, and applied ML. My project work includes full-stack development with React and Node.js, and comparing BERT and LSTM for sentiment analysis.
+
+## Start here
+
+| Project | What to look at |
+| --- | --- |
+| [Support Ticket Triage](projects/support-ticket-triage/) · Python | A text classifier that explains its routing decision and sends uncertain tickets for manual review. Includes a synthetic dataset, holdout evaluation, and unit tests. |
+| [Telecom Plan Lab](projects/telecom-plan-lab/) · JavaScript | An interactive monthly plan comparison that shows the cost breakdown behind its recommendation. Open `index.html` locally; no server or API key needed. Includes pricing tests. |
+
+These are AI-assisted portfolio demos using synthetic or fictional data, not production or client work.
+
+## Original portfolio site
+
 Welcome to my personal portfolio! This project highlights my skills, projects, and experience as a software developer.
 
 📌 About Me
