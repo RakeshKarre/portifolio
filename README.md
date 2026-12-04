@@ -6,6 +6,7 @@ B.Tech graduate in Artificial Intelligence and Machine Learning, based in Hydera
 
 | Project | What to look at |
 | --- | --- |
+| **[Evidence RAG Lab](projects/evidence-rag/)** · Python / Retrieval | Citation-first policy QA with hybrid search, evidence gating, and an evaluation harness comparing three retrievers. |
 | [Support Ticket Triage](projects/support-ticket-triage/) · Python | A text classifier that explains its routing decision and sends uncertain tickets for manual review. Includes a synthetic dataset, holdout evaluation, and unit tests. |
 | [Telecom Plan Lab](projects/telecom-plan-lab/) · JavaScript | An interactive monthly plan comparison that shows the cost breakdown behind its recommendation. Open `index.html` locally; no server or API key needed. Includes pricing tests. |
 
